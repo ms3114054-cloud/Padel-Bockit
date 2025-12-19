@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Padel Bookit - Book Padel Courts Online</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <div class="logo">Padel Bookit</div> <!-- Replace with actual logo image -->
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#how-it-works">How It Works</a></li>
+                <li><a href="#booking">Book Now</a></li>
+                <li><a href="#features">Features</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div>
+            <img src="image/main.png" alt="">
+        </div>
+        <div class="container">
+            <p>Fast, easy, and reliable court reservations for padel enthusiasts. Play more, book less.</p>
+            <a href="#booking" class="btn">Book a Court</a>
+        </div>
+    </section>
+
+    <section id="how-it-works" class="how-it-works">
+        <div class="container">
+            <h2>How It Works</h2>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-icon">📍</div>
+                    <h3>Choose Location</h3>
+                    <p>Select your preferred padel club or court location.</p>
+                </div>
+                <div class="step">
+                    <div class="step-icon">📅</div>
+                    <h3>Select Date & Time</h3>
+                    <p>Pick an available date and time slot that fits your schedule.</p>
+                </div>
+                <div class="step">
+                    <div class="step-icon">✅</div>
+                    <h3>Confirm Booking</h3>
+                    <p>Review and confirm your booking with one click.</p>
+                </div>
+                <div class="step">
+                    <div class="step-icon">🎾</div>
+                    <h3>Play Padel</h3>
+                    <p>Arrive and enjoy your game!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="booking" class="booking">
+        <div class="container">
+            <h2>Book Your Court</h2>
+            <div class="booking-form">
+                <div class="form-group">
+                    <label for="location">Choose Location</label>
+                    <select id="location">
+                        <option>Select a club</option>
+                        <option>Club A - Downtown</option>
+                        <option>Club B - Uptown</option>
+                        <option>Club C - Riverside</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Select Date</label>
+                    <div class="calendar">
+                        <!-- Simplified calendar for demo -->
+                        <div class="day available" data-date="2023-10-01">1</div>
+                        <div class="day available" data-date="2023-10-02">2</div>
+                        <div class="day" data-date="2023-10-03">3</div>
+                        <div class="day available" data-date="2023-10-04">4</div>
+                        <div class="day available" data-date="2023-10-05">5</div>
+                        <div class="day" data-date="2023-10-06">6</div>
+                        <div class="day available" data-date="2023-10-07">7</div>
+                        <!-- Add more days as needed -->
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>Select Time Slot</label>
+                    <div class="time-slots">
+                        <div class="time-slot available" data-time="10:00">10:00 AM</div>
+                        <div class="time-slot available" data-time="11:00">11:00 AM</div>
+                        <div class="time-slot" data-time="12:00">12:00 PM</div>
+                        <div class="time-slot available" data-time="13:00">1:00 PM</div>
+                        <div class="time-slot available" data-time="14:00">2:00 PM</div>
+                        <div class="time-slot" data-time="15:00">3:00 PM</div>
+                    </div>
+                    <a href="#booking" class="btn">Book</a>
+                </div>
+                <div class="summary" id="summary" style="display: none;">
+                    <h3>Booking Summary</h3>
+                    <p>Location: <span id="sum-location"></span></p>
+                    <p>Date: <span id="sum-date"></span></p>
+                    <p>Time: <span id="sum-time"></span></p>
+                    <p>Price: $20/hour</p>
+                    <button class="btn btn-secondary" id="confirm-btn">Confirm Booking</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="features">
+        <div class="container">
+            <h2>Why Choose Padel Bookit?</h2>
+            <div class="features-grid">
+                <div class="feature">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Real-Time Availability</h3>
+                    <p>Check and book courts instantly with live updates.</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">🚀</div>
+                    <h3>Fast Booking</h3>
+                    <p>Reserve in seconds with our streamlined process.</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">🔄</div>
+                    <h3>Easy Cancellation</h3>
+                    <p>Cancel or reschedule with no hassle.</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">📱</div>
+                    <h3>Modern UX</h3>
+                    <p>Enjoy a sleek, mobile-first experience.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div>
+                <p>&copy; Mahmoud Slim,. All rights reserved.</p>
+            </div>
+            <div>
+                <p>Coming Soon: Mobile App</p>
+                <p>Contact: 01154988185</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
